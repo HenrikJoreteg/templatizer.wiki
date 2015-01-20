@@ -3,4 +3,4 @@
 #Questions
 
 
-1. I'm wondering about security: Does HTML escaping essentially respect Jade's `=` vs `!=` (and `#{...}` vs `!{...}) model?
+1. I'm wondering about security: Does HTML escaping essentially respect Jade's `=` vs `!=` (and `#{...}` vs `!{...}`) model?
